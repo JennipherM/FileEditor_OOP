@@ -1,0 +1,10 @@
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\bin\Debug\FileEditor.exe.config
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\bin\Debug\FileEditor.exe
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\bin\Debug\FileEditor.pdb
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.csproj.AssemblyReference.cache
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.Form1.resources
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.Properties.Resources.resources
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.csproj.GenerateResource.cache
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.csproj.CoreCompileInputs.cache
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.exe
+C:\Users\Jennipher\C#_OOP\FileEditor\FileEditor\obj\Debug\FileEditor.pdb
